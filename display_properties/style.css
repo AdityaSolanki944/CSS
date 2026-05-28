@@ -1,0 +1,10 @@
+div{
+    height: 100px;
+    width: 100px;
+    padding: 25px;
+    margin:25px;
+    display: inline-block;
+}
+#t1{
+    display: none;
+}

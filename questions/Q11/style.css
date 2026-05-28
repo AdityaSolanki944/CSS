@@ -1,0 +1,72 @@
+*{
+   margin:0%;
+    box-sizing: border-box;
+}
+.navbar{
+    height:80px;
+    background-color:#0f1111;
+    color:white;
+    display: flex;
+    align-items: center;
+}
+.nav_logo{
+    /* margin-top:10px; */
+    margin-left:10px;
+    height: 60px;;
+    width: 140px;
+
+}
+.logo{
+    height:50px;
+    width:130px;
+    background-image: url("/images/anazonelogo.png");
+    background-size:cover;
+}
+.border{
+    border: 1px solid transparent;
+}
+.border:hover{
+    border:1px solid white;
+}
+.add-first{
+    /* margin-top: 10px; */
+    color:#cccc;
+    font-size: 1rem;
+    margin-left: 20px;
+}
+.add-sec{
+    color:white;
+    font-size: 1.5rem;
+
+}
+.nav-address{
+    margin-right: 10px;
+}
+.add-icon{
+    display:flex;
+    align-items: center;
+}
+.nav-search{
+    display:flex;
+    height: 40px;
+    width: 320px;
+}
+.search-icon{
+    background-color:rgb(253, 143, 0);
+    border-top-right-radius:5px;
+    border-bottom-right-radius:5px;
+    display:flex;
+    align-items: center;
+    color:black;
+}
+.search-input{
+    width: 660px;
+    border:none;
+}
+.select-search{
+    background-color: #0f1111;
+    border-top-left-radius:5px;
+    border-bottom-left-radius:5px;
+    border:none;
+    width: 50px;
+}

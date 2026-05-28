@@ -1,0 +1,28 @@
+ul{
+    background-color: pink;
+    display: flex;
+    justify-content: space-around;
+}
+a{
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    color:black;
+}
+li{
+    list-style-type: none;
+    
+}
+#d1{
+    height:100px;
+    width:100px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#d2{
+    height:50px;
+    width:50px;
+    background-color: white;
+}

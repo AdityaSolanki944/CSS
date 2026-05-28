@@ -1,0 +1,17 @@
+div{
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    border:black 5px solid;
+    border-top: red 5px solid;
+    animation: loder 1s infinite;
+}
+@keyframes loder{
+    form{
+        transfrom:rotate(0deg)
+    }
+    to{
+        transform:rotate(360deg)
+    }
+
+}

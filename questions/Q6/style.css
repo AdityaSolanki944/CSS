@@ -1,0 +1,35 @@
+*{
+    padding: 0%;
+    margin:0%;
+}
+#t1{
+    height: 50px;
+    background-color: black;
+    color:white;
+}
+button{
+    background-color:#f08804;
+    color:white;
+}
+#t2{
+    font-size:25px;
+    color:#f08804;
+}
+a{
+    margin-right:200px;
+    text-decoration: none;
+    color:white;
+}
+.g1{
+    height: 100px;
+    width: 100px;
+    border:black solid;
+    display: inline-block;
+}
+footer{
+    background-color: black;
+    color:white;
+}
+#d1{
+    height: 500px;
+}

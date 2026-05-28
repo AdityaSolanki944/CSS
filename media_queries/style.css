@@ -1,0 +1,23 @@
+div {
+    height: 300px;
+    width: 300px;
+    background-color: rgb(244, 10, 244);
+}
+
+@media (width: 600px) {
+    div {
+        background-color: red;
+    }
+}
+
+@media(min-width:500px){
+    div{
+        background-color: pink;
+    }
+}
+
+@media(min-width:400px) and (max-width:800px){
+    div{
+        background-color:yellow;
+    }
+}

@@ -1,0 +1,36 @@
+div{
+    height:300px;
+    width:300px;
+    border: solid black;
+    background-color: plum;
+    position:absolute;
+    top:200px;
+    left:200px;
+    /* animation:colorAnimate;
+    animation-duration: 1s; */
+    /* animation-timing-function: ease-in;
+    animation-delay: 1s;
+    animation-iteration-count:5;
+    animation-direction: normal;
+    animation-direction: reverse; */
+    animation: colorAnimate 2s ease-in 0s infinite normal;
+}
+/* @keyframes colorAnimate {
+    from{
+        background-color: plum;
+    } to{ background-color: red }
+} */
+@keyframes colorAnimate{
+    0%{
+        left:0px;
+        background-color: aqua;
+    }
+    50%{
+        background-color: pink;
+    }
+    to{
+        left:300px;
+        background-color: aquamarine;
+        color:white
+    }
+}
